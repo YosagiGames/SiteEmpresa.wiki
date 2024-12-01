@@ -1,1 +1,634 @@
-.
+# Personalização CSS
+- A aparência do site é completamente feita através da formatação do CSS. As sessões estabelecidas por classes iguais usufruem das mesmas configurações para evitar repetições.
+```
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(59, 0, 0);
+    color: white;
+    font-size: 15px;
+}
+.caixa{
+    background-color: rgb(92, 0, 0);
+    display: grid;
+    grid-template-columns: auto;
+}
+.sessao{
+    display: grid;
+    grid-template-columns: auto;
+    margin-top: 15vw;
+}
+.titulo{
+    width: auto;
+    font-size: 90px;
+    margin-bottom: 5vh;
+}
+/*------------------------------------------------------------------------*/
+/*----------------------------- Barra scroll -----------------------------*/
+::-webkit-scrollbar {
+    width: auto;
+}
+  
+  ::-webkit-scrollbar-track {
+    background: rgb(59, 0, 0);
+}
+  
+  ::-webkit-scrollbar-thumb {
+    background-image: linear-gradient(rgb(59, 0, 0), rgb(0, 0, 0), rgb(59,0,0));
+    border-radius: 20px;
+    height: 2px;
+}
+  ::-webkit-scrollbar-thumb:hover {
+    background-image: linear-gradient(rgb(59, 0, 0), rgb(255, 208, 0),rgb(59, 0, 0));
+
+}
+/*------------------------------------------------------------------------*/
+/*---------------------------- Barra superior ----------------------------*/
+header{
+    display: grid;
+    grid-template-columns: 60px auto auto;
+    position: fixed;
+    z-index: 2;
+    width: 100vw;
+    height: 8vh;
+    padding: 1vh;
+    background-color: rgb(29, 0, 0);
+    border-radius: 0 0 20px 20px;
+}
+header img{
+    width: 6vh;
+    height: 6vh;
+}
+header h1{
+    padding: 1vh;
+    width: 200px;
+    height: 6vh;
+    font-size: 35px;
+    overflow-y: hidden;
+}
+#ferramentas{
+    width: 50vw;
+    height: 6vh;
+    display: flex;                 
+    flex-direction: row;            
+    flex-wrap: wrap;   
+    margin: auto;     
+    margin-left: 40vw;      
+}
+#ferramentas button{
+    width: auto;
+    height: 6vh;
+    padding: 10px;
+    margin: 0 0.5vw;
+    background-color: transparent;
+    border: 30px;
+    font-size: large;
+    color: aliceblue;
+    justify-content: flex-end;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+#ferramentas button:hover{
+    background-color: rgba(170, 47, 47, 0.336);
+    border-radius: 7.5px;
+}
+/*------------------------------------------------------------------------*/
+/*--------------------------------- Capa ---------------------------------*/
+.capa{
+    margin-bottom: 17vh;
+    padding-top: 6.5vh;
+    height: 100vmin;
+    display: inline-flex;
+}
+#titulos{
+    width: auto;
+    height: auto;
+    position: absolute;
+    padding: 4vmin 0 0 10vw;
+    font-size: 9vmin;
+    color: rgb(255, 255, 255);
+    overflow-y: hidden;
+    overflow-x: hidden;
+    z-index: 1;
+}
+#titulos h2{
+    width: 700px;
+    font-size: 125px;
+    overflow-y: hidden;
+    
+}
+#titulos h3{
+    font-size: 30px;
+    padding-left: 0.5vw;
+}
+#titulos p{
+    width: 30vw;
+    margin: 30px 0 60px 0;
+    font-size: 16px;
+    padding-left: 0.5vw;
+}
+.capa img{
+    width: 108vmin;
+    height: 144vmin;
+    margin-left: 35vw;
+    position: absolute;
+    transform: translate(10vw, -20vh);
+}
+/*------------------------------------------------------------------------*/
+/*--------------------------- Sobre Identidade ---------------------------*/
+#identidade .titulo{
+    padding: 0;
+    text-align: center;
+}
+#identidade #MiViVa{
+    margin: 0 12.5vw;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+#identidade div .desc{
+    background-color: rgb(39, 0, 0);
+    width: auto;
+    height: 300px;
+    margin: 2vh 1vw;
+    padding: 2vh 2vw;
+    border-radius: 2vmax 0;
+    font-size: 23px;
+}
+#identidade #MiViVa .desc h3{
+    font-size: 40px;
+}
+#identidade #MiViVa .desc p{
+    padding-left: 30px;
+}
+/*------------------------------------------------------------------------*/
+/*----------------------------- Sobre o Jogo -----------------------------*/
+#sobreJogo{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+#sobreJogo #jogoDesc{
+    width: 750px;
+    height: auto;
+    padding: 2vmin 4vmin 8vmin 2vmin;
+    margin-left: 8vw;
+    font-size: 20px;
+    overflow-y: hidden;
+    text-align: justify;
+}
+#sobreJogo button{
+    width: 140px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 4vmin;
+    border: 0px;
+    background-color: rgb(31, 0, 0);
+    color:aliceblue;
+    margin-top: 40px;
+}
+#sobreJogo iframe{
+    margin: 0;
+    border-radius: 30px;
+}
+/*------------------------------------------------------------------------*/
+/*----------------------------- Sobre o App -----------------------------*/
+
+#aplicativo{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+#aplicativo #appDesc{
+    width: 750px;
+    height: auto;
+    padding: 2vmin 4vmin 8vmin 2vmin;
+    margin-left: 8vw;
+    font-size: 20px;
+    overflow-y: hidden;
+    text-align: justify;
+}
+#aplicativo button{
+    width: 140px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 4vmin;
+    border: 0px;
+    background-color: rgb(31, 0, 0);
+    color:aliceblue;
+    margin-top: 40px;
+}
+#aplicativo #imgMobile{
+    width: 748px;
+    height: 409.5px;
+}
+/*------------------------------------------------------------------------*/
+/*---------------------------- Sobre a equipe ----------------------------*/
+#equipe{
+    width: 100vw;
+}
+#equipe h2{
+    margin-left: 8vh;
+}
+#membros{
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+}
+.membro{
+    background-color: rgb(214, 214, 214);
+    width: 250px;
+    height: auto;
+    text-align: center;
+    border-radius: 0 2vmin;
+    overflow-y: hidden;
+    margin: 0 20px 5vh 20px;
+    color:black;
+}
+.membro .infoMembro{
+    display: block;
+    background-color: rgb(219, 219, 219);
+}
+.membro .infoMembro img{
+    width: 260px;
+    height: 300px;
+}
+.membro h2{
+    font-size: 2vh;
+}
+.membro .links{
+    display: inline-flex;
+    margin: 10px 0;
+}
+.membro .links img{
+    width: 40px;
+    height: 40px;
+    margin: 0 0.25vmax;
+}
+.membro .links div{
+    padding: 7px 0 2.5px 0;
+    display: inline-flex;
+    margin-right: 1.5vw;
+}
+.membro .links h4{
+    font-size: 17px;
+    height: 30px;
+    margin: auto;
+}
+.membro .func{
+    position: absolute;
+    font-size: 20px;
+    width: 310px;
+    height: 40px;
+    padding: 5px;
+    transform: translate(-135px, -168px) rotate(-90deg);
+    color: rgb(0, 0, 0);
+    background-color:  rgb(219, 219, 219);
+}
+/*------------------------------------------------------------------------*/
+/*----------------------------- Contate-nos -----------------------------*/
+#local{
+    margin: auto;
+    display: grid;
+    grid-template-columns: 39vw 0.25vw 39vw;
+    gap: 5vw;
+    padding: 5vw;
+    width: 80vw;
+    background-color: rgba(31, 0, 0, 0.514);
+    border-radius: 30px;
+    box-shadow: inset 0px 0px 40px 40px rgb(92,0,0);
+}
+#local #divisa{
+    background-color: aliceblue;
+}
+#local #infoLocal p{
+    margin-top: 5vh;
+    text-align: center;
+}
+#contato{
+    margin-bottom: 300px;
+}
+#contato h2{
+    margin-left: 8vh;
+}
+#contato h3{
+    font-size: 50px;
+}
+#contato iframe{
+    border-radius: 30px;
+    transform: translate(60px, 0);
+}
+#redes h3{
+    font-size: 50px;
+}
+#redes .links div{
+    display: grid;
+    grid-template-columns: 45px auto;
+    width: 20vw;
+}
+#redes .links div p{
+    width: 15vw;
+    margin: auto;
+}
+#redes .links img{
+    width: 40px;
+    height: 40px;
+    margin: 0 0.25vmax;
+}
+
+footer{
+    background-color: rgb(59, 0, 0);
+    text-align: center;
+    height: 75px;
+    padding: 20px;
+}
+
+
+/*------------------------------------------------------------------------*/
+/*----------------------------- Pagina do jogo -----------------------------*/
+
+.capaJogo{
+    background-image: url('../Img/capa.png');
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: 100vw auto;
+}
+.capaJogo img{
+    width: 40vw;
+    height: 55vh;
+    position: absolute;
+    border-radius: 30px;
+    transform: translate(50vw, 0);
+}
+.capaJogo .grad #titulos p{
+    font-size: 17px;
+}
+.capaJogo button{
+    width: 140px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 4vmin;
+    border: 0px;
+    background-color: rgb(31, 0, 0);
+    color:aliceblue;
+    margin-top: 40px;
+}
+.grad{
+    width: 100vw;
+    height: 100vh;
+    padding-top: 20vh;
+    background-image: linear-gradient(rgba(87, 0, 0, 0.678),rgba(77, 0, 0, 0.699));
+}
+
+#trailer{
+    width: 70vw;
+    margin: auto;
+    margin-top: 10vh;
+}
+#trailer h3{
+    text-align: center;
+}
+#trailer iframe{
+    width: 70vw;
+    height: 70vh;
+}
+
+
+.carroI{ 
+    width: 75vw;
+    padding: 5vh 5vw;
+    height: 60vh;
+    display: grid;
+    grid-template-columns: 30vw 30vw;
+    margin: auto;
+    margin-top: 15vh;
+    padding: 0 5vw;
+    background-color: rgb(59, 0, 0);
+}
+.carroI p{
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+}
+.carroI h3{
+    font-size: 90px;
+    margin-bottom: 3vh;
+}
+.carroI img{
+    position: absolute;
+    transform: translate(20vw, 0) scaleX(-1);
+}
+
+.carroII{ 
+    width: 75vw;
+    padding: 5vh 5vw;
+    height: 60vh;
+    display: grid;
+    grid-template-columns: 30vw 30vw;
+    margin: auto;
+    margin-top: 15vh;
+    padding: 0 5vw;
+    background-color: rgb(59, 0, 0);
+
+}
+.carroII p{
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+}
+.carroII h3{
+    font-size: 90px;
+    margin-bottom: 3vh;
+}
+.carroII img{
+    transform: translate(-7vw, 0);
+}
+
+
+
+#hq{
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 90vw;
+}
+#hq #hqDesc{
+    width: 750px;
+    height: auto;
+    padding: 2vmin 4vmin 8vmin 2vmin;
+    margin-left: 8vw;
+    font-size: 20px;
+    overflow-y: hidden;
+    text-align: justify;
+}
+#comic img{
+    width: 17.5vw;
+    height: 57.5vh;
+}
+#comic div{
+    width: 17.5vw;
+    display: flex;
+    justify-content: space-around;
+}
+#comic div button{
+    background-color: transparent;
+    font-size: 70px;
+    border-color: transparent;
+}
+#comic div button:hover{
+    color: red;
+}
+
+#ferra{
+    margin-bottom: 10vh;
+    padding: 0 10vw;
+}
+#ferra div{
+    margin: auto;
+    display: grid;
+    grid-template-columns: 140px 140px 140px 140px;
+}
+#ferra img{
+    width: 120px;
+    height: 120px;
+    margin: 10px;
+}
+``` 
+
+
+## Responsividade: 50%
+- O site é compatível a monitores de menor que 1920p. O site se autoconfigura para se adaptar melhor a resolução de tela do usuário.
+```
+@media only screen and (max-width: 950px) {
+    header{
+        grid-template-columns: 50px 100px 700px;
+    }
+    #ferramentas{
+        margin-left: 12vw;
+        width: 100vw;
+    }
+    #ferramentas button{
+        padding: 5px;
+    }
+    
+    /*--------------------------------- Capa ---------------------------------*/
+    #titulos{
+        position: absolute;
+        padding: 4vmin 0 0 10vw;
+        font-size: 9vmin;
+        color: white;
+        overflow-y: hidden;
+        overflow-x: hidden;
+        z-index: 1;
+    }
+    #titulos h2{
+        width: 350px;
+        font-size: 75px;
+        overflow-y: hidden;
+    }
+    #titulos h3{
+        font-size: 20px;
+        padding-left: 3vw;
+    }
+    #titulos p{
+        width: 500px;
+        font-size: 1.4vmin;
+        padding-left: 6vw;
+        margin: 15px 0 30px 0;
+    }
+    #capa{
+        height: 44vmin;
+    }
+    #capa img{
+        width: 50vmin;
+        height: 70vmin;
+        margin-left: 50vw;
+        position: absolute;
+        transform: translate(20px, -70px);
+    }
+    /*------------------------------------------------------------------------*/
+    /*--------------------------- Sobre Identidade ---------------------------*/
+    #identidade #MiViVa{
+        grid-template-columns: auto;
+    }
+    #identidade div .desc{
+        width: 390px;
+        margin: 2vh auto;
+    }
+    /*------------------------------------------------------------------------*/
+    /*----------------------------- Sobre o Jogo -----------------------------*/
+    
+    #sobreJogo{
+        grid-template-columns: auto;
+    }
+    #sobreJogo iframe{
+        margin-left: 10vmin;
+    }
+
+    /*------------------------------------------------------------------------*/
+    /*----------------------------- Sobre o Jogo -----------------------------*/
+    
+    #aplicativo{
+        grid-template-columns: auto;
+    }
+    #aplicativo #imgMobile{
+        margin-left: 10vmin;
+    }
+
+    /*------------------------------------------------------------------------*/
+    /*---------------------------- Sobre a equipe ----------------------------*/
+    #equipe{
+        width: 100vw;
+    }
+    #membros{
+        display: grid;
+        grid-template-columns: auto auto auto;
+    }
+    .membro .links img{
+        width: 40px;
+        height: 40px;
+        margin: 0 0.25vmax;
+    }
+    .membro .links div{
+        padding: 7px 0 2.5px 0;
+        display: inline-flex;
+        margin-right: 75px;
+    }
+    .membro .links h4{
+        font-size:17px;
+        width: auto;
+        margin: auto;
+    }
+    /*------------------------------------------------------------------------*/
+    /*----------------------------- Contate-nos -----------------------------*/
+    #local{
+        margin: auto;
+        display: grid;
+        grid-template-columns: 750px;
+        gap: 0;
+        height: 90vh;
+        padding: 10vh;
+    }
+    #local p{
+        width: 600px;
+        height: 50px;
+        margin-top: 20px;
+    }
+    #local iframe{
+        width: 500px;
+        height: 270px;
+    }
+    #redes h3{
+        transform: translate(4vw, 0);
+    }
+    #redes .links div{
+        margin: auto;
+    }
+    #local #divisa{
+        width: 0;
+        height: 0;
+    }
+
+  }
+```
