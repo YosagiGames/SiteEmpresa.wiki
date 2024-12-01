@@ -5,6 +5,18 @@ O site foi dividido em diversos segmentos dedicados para cada assunto abordado n
 ## Sessões do Site
 ### Capa
 - Na capa é apresentado a face da empresa, o mascote Yosagi. Além dele é apresentado o título e uma breve descrição de quem somos.
+```ruby
+<div class="capa">
+        <div id="titulos">
+            <h2>YOSAGI GAMES</h2>
+            <h3 class="titulo">QUEM SOMOS NÓS?</h3>
+            <p>
+                "Yosagi Games é uma empresa desenvolvedora de games brasileira dedicada a criar experiências de jogos únicas e culturalmente relevantes para o mercado brasileiro. A Empresa se compromete em criar experiências inovadoras que conectam jogadores e destacam a essência cultural brasileira. Nosso compromisso é entregar jogos autênticos, alinhados às expectativas do público e às riquezas da nossa identidade."
+            </p>
+        </div>
+        <img src="img/gatoSite.png" title="gato">
+    </div>
+```
 
 ## Sessão
 - Sessão é uma divisão que vai comportar qualquer elemento necessário. É através das sessões que os espaçamentos e formatações gerais são feitos.
