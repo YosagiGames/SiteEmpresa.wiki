@@ -38,13 +38,33 @@ O site foi dividido em diversos segmentos dedicados para cada assunto abordado n
 ```
 ![capa](https://github.com/YosagiGames/SiteEmpresa/blob/main/SiteEmpresa/Img/imgRM/capa.png)
 
+### Capa sobre o jogo
+- Na capa da pagina sobre o jogo, é apresentada a capa do projeto sendo seguida pelo trailer do jogo
+```
+<div class="capaJogo"> 
+        <div class="grad">
+            <div id="titulos">
+                <h2 class="titulos">Caos Crusier</h2>
+                <p>
+                    O surgimento do continente Annes, formado por movimentos tectônicos, revelou um combustível revolucionário: mais limpo e potente que os fósseis. Após conflitos globais e pressão ativista, Annes se tornou um símbolo de união tecnológica, reunindo países em uma nova era de avanços únicos e independentes. Agora, com seu desenvolvimento acelerado, Annes promove corridas automobilísticas internacionais, oferecendo como prêmio o desenvolvimento exclusivo de tecnologia para o vencedor, reforçando sua missão de unir o mundo através da inovação
+                </p>
+                <button type="button">Baixe Aqui</button>
+            </div>
+            <img src="Img/capa.png" title="capa"/>
+        </div>
+    </div>
+
+```
+![capa](https://github.com/YosagiGames/SiteEmpresa/blob/main/SiteEmpresa/Img/imgRM/capa%20Jogo.png)
+
 ### Sessão
 - Sessão é uma divisão que vai comportar qualquer elemento necessário. É através das sessões que os espaçamentos e formatações gerais são feitos.
 #### Sessões Informativas
 - Todas as sessões informativas seguem o mesmo padrão, mostram um texto sobre o assunto abordado juntamente a uma imagem ou vídeo descritivo do assunto. Os artigos de sessão do site são:
    - **Sobre o Jogo**: Mostra informações sobre o jogo atualmente produzido pela empresa. Essa sessão guia o usuário para uma página dedicada ao jogo em si.
 ![carro](https://github.com/YosagiGames/SiteEmpresa/blob/main/SiteEmpresa/Img/imgRM/sobrejogo.png)
-   - **Sobre o Aplicativo**: Mostra informações sobre a aplicação relativa ao jogo, na qual vocÊ pode saber mais sobre clicando [AQUI](https://github.com/YosagiGames/AppCaosCrusier).
+   - **Sobre o Aplicativo**: Mostra informações sobre a aplicação relativa ao jogo, na qual você pode saber mais sobre clicando [AQUI](https://github.com/YosagiGames/AppCaosCrusier).
+![app](https://github.com/YosagiGames/SiteEmpresa/blob/main/SiteEmpresa/Img/imgRM/app.png)
 ```
     <div class="caixa">
 
