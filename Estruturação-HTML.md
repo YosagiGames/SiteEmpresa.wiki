@@ -57,6 +57,104 @@ O site foi dividido em diversos segmentos dedicados para cada assunto abordado n
 ```
 ![capa](https://github.com/YosagiGames/SiteEmpresa/blob/main/SiteEmpresa/Img/imgRM/capa%20Jogo.png)
 
+### Identidade
+- Nesse segmento são apresentados a visão, missão e valores da nossa empresa.
+```
+ <article class="sessao" id="identidade">
+            <h2 class="titulo">identidade</h2>
+            <div id="MiViVa">
+                <div class="desc" id="missao">
+                    <h3>Missão</h3>
+                    <p>Trazer entretenimento, inovação e criatividade para o mundo dos jogos.</p>
+                </div>
+                <div class="desc" id="visao">
+                    <h3>Visão</h3>
+                    <p>Ter reconhecimento e trazer mais atenção e valor a indústria de jogos brasileiros e indie.</p>
+                </div>
+                <div class="desc" id="valores">
+                    <h3>Valores</h3>
+                    <p> Nós prezamos o respeito, a ética e a recognicao da área de desenvolvimento de jogos.</p>
+                </div>
+            </div>
+        </article>
+```
+![missão](https://github.com/YosagiGames/SiteEmpresa/blob/main/SiteEmpresa/Img/imgRM/identidade.png)
+
+### Equipe
+- Aqui é apresentado os membros da equipe da empresa.
+```
+        <article class="sessao" id="equipe">
+            <h2 class="titulo">Time</h2>
+
+            <div id="membros">
+                <div class="membro">
+                    <div class="infoMembro">
+                        <img src="img/filipe.jpeg" title="membro">
+                    </div>   
+                    <div class="func"><h3>Game Developer</h3></div>
+                    <div class="links">
+                        <h4>Filipe Custodio Gonçalves</h4>
+                    </div>
+                </div>
+
+
+                <div class="membro">
+                    <div class="infoMembro">
+                        <img src="img/gabi.png" title="membro">
+                    </div>   
+                    <div class="func"><h3>Game Artist</h3></div>
+                    <div class="links">
+                        <h4>Gabriele Batista Sousa</h4>
+                    </div>
+                </div>
+
+
+                <div class="membro">
+                    <div class="infoMembro">
+                        <img src="img/lapa.jpeg" title="membro">
+                    </div>   
+                    <div class="func"><h3>Designer 3D</h3></div>
+                    <div class="links">
+                        <h4>Letícia da Lapa Silva</h4>
+                    </div>
+                </div>
+
+
+                <div class="membro">
+                    <div class="infoMembro">
+                        <img src="img/Santiago.jpg" title="membro">
+                    </div>   
+                    <div class="func"><h3>Social Midia</h3></div>
+                    <div class="links">
+                        <h4>Mariana Santiago Matos</h4>
+                    </div>
+                </div>
+
+
+                <div class="membro">
+                    <div class="infoMembro">
+                        <img src="img/robert.jpeg" title="membro">
+                    </div>   
+                    <div class="func"><h3>Game Designer</h3></div>
+                    <div class="links">
+                        <h4>Robert Caio Gomes Mota</h4>
+                    </div>
+                </div>
+
+                <div class="membro">
+                    <div class="infoMembro">
+                        <img src="img/yuri.jpg" title="membro">
+                    </div>   
+                    <div class="func"><h3>Mobile Developer</h3></div>
+                    <div class="links">
+                        <h4>Mariana Telis Garcia</h4>
+                    </div>
+                </div>
+            </div>
+            
+        </article>
+```
+![equipe](https://github.com/YosagiGames/SiteEmpresa/blob/main/SiteEmpresa/Img/imgRM/equip.png)
 ### Sessão
 - Sessão é uma divisão que vai comportar qualquer elemento necessário. É através das sessões que os espaçamentos e formatações gerais são feitos.
 #### Sessões Informativas
